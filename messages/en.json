@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "siteName": "Nova Aesthetic",
+    "titleSuffix": "Nova Aesthetic"
+  },
+  "announcementBar": "NEW CLIENTS WELCOME · NATURAL RESULTS · MEDICAL-LED CARE",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "treatments": "Treatments",
+    "pricing": "Pricing",
+    "results": "Results",
+    "faqs": "FAQs",
+    "contact": "Contact",
+    "bookConsultation": "Book Consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "exploreTreatment": "Explore Treatment",
+    "viewAllTreatments": "View All Treatments",
+    "bookNow": "Book Now",
+    "bookConsultation": "Book Consultation",
+    "requestConsultation": "Request Consultation",
+    "requestMyConsultation": "Request My Consultation",
+    "getDirections": "Get Directions",
+    "followOnInstagram": "Follow On Instagram",
+    "meetTheTeam": "Meet The Team",
+    "relatedTreatments": "Related Treatments",
+    "priceFrom": "From",
+    "duration": "Treatment Time",
+    "downtime": "Downtime",
+    "resultsTimeline": "Results",
+    "benefits": "Benefits",
+    "whoItsFor": "Who It's For",
+    "whatToExpect": "What To Expect",
+    "process": "Treatment Process",
+    "aftercare": "Aftercare",
+    "overview": "Overview",
+    "frequentlyAskedQuestions": "Frequently Asked Questions",
+    "exploreTreatments": "Explore Treatments",
+    "messageOnWhatsapp": "Message Us On WhatsApp",
+    "contactUsWhatsapp": "Contact us on WhatsApp",
+    "sendMessage": "Send Message",
+    "readOurFaqs": "Read Our FAQs"
+  },
+  "footer": {
+    "description": "Medical-led aesthetics designed to enhance your natural beauty.",
+    "quickLinks": "Quick Links",
+    "treatments": "Treatments",
+    "contact": "Contact",
+    "follow": "Follow",
+    "language": "Language",
+    "openingHours": "Opening Hours",
+    "openingHoursValue": "Mon–Fri 9:00–18:00, Sat 10:00–16:00",
+    "copyright": "© {year} Nova Aesthetic. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsConditions": "Terms & Conditions",
+    "cookiePolicy": "Cookie Policy"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Enhance. Refine. Empower.",
+      "headingLine1": "Natural Aesthetics.",
+      "headingAccent": "Confident You.",
+      "description": "Medical-led aesthetic treatments tailored to your features, designed to enhance your natural beauty.",
+      "primaryCta": "Book Consultation",
+      "secondaryCta": "Explore Treatments"
+    },
+    "trustPoints": {
+      "medicalLed": {
+        "title": "Medical-Led Care",
+        "description": "Every treatment plan is designed and delivered by qualified practitioners."
+      },
+      "premiumProducts": {
+        "title": "Premium Products",
+        "description": "We use only trusted, medical-grade products for safe, beautiful results."
+      },
+      "naturalResults": {
+        "title": "Natural Results",
+        "description": "Our philosophy is enhancement, never over-treatment."
+      }
+    },
+    "signatureTreatments": {
+      "eyebrow": "What We Offer",
+      "heading": "Our Signature Treatments",
+      "subtitle": "Subtle enhancements. Beautifully natural results."
+    },
+    "about": {
+      "eyebrow": "About Nova Aesthetic",
+      "headingLine1": "Experienced.",
+      "headingLine2": "Trusted.",
+      "headingAccent": "Here for You.",
+      "description": "Nova Aesthetic was founded on the belief that aesthetic treatment should feel personal, never transactional. Every visit begins with a genuine conversation about your features, your skin and what you want to see change — and just as importantly, what you'd like to keep exactly as it is.",
+      "checklist": [
+        "Fully Qualified & Insured",
+        "Medical-Grade Products",
+        "Personalised Treatment Plans",
+        "Natural-Looking Results",
+        "Patient-Focused Care"
+      ]
+    },
+    "consultationCard": {
+      "title": "Book Your Consultation",
+      "description": "Take the first step towards feeling confident in your skin.",
+      "cta": "Book Now"
+    },
+    "featureCards": {
+      "eyebrow": "How It Works",
+      "heading": "Your Journey With Us",
+      "consultation": {
+        "title": "Your Consultation",
+        "description": "Every journey starts with a personalised consultation."
+      },
+      "products": {
+        "title": "Premium Products",
+        "description": "We use trusted, medical-grade products for safe, beautiful results."
+      },
+      "aftercare": {
+        "title": "Aftercare Matters",
+        "description": "Follow our aftercare guidance for the best possible results."
+      },
+      "visit": {
+        "title": "Visit The Clinic",
+        "description": "42 Wimpole Street, Marylebone, London W1G 8AN"
+      }
+    },
+    "whyChoose": {
+      "eyebrow": "Our Difference",
+      "heading": "Why Nova Aesthetic?",
+      "reasons": [
+        {
+          "title": "Medical Expertise",
+          "description": "Evidence-led treatments delivered with care and precision."
+        },
+        {
+          "title": "Natural Results",
+          "description": "Our philosophy is enhancement, never over-treatment."
+        },
+        {
+          "title": "Personalised Care",
+          "description": "Every treatment plan is designed around you."
+        },
+        {
+          "title": "Premium Products",
+          "description": "We only use trusted, high-quality medical aesthetics products."
+        },
+        {
+          "title": "Aftercare Support",
+          "description": "We guide you throughout your treatment journey."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Client Stories",
+      "heading": "Kind Words From Our Clients"
+    },
+    "instagram": {
+      "eyebrow": "Follow Along",
+      "heading": "Follow Our Journey",
+      "handle": "@novaaesthetic"
+    },
+    "finalCta": {
+      "heading": "Ready to Feel Like You, Only Refined?",
+      "subtitle": "Book your personalised consultation and discover a treatment plan designed around you.",
+      "cta": "Book Your Consultation"
+    }
+  },
+  "treatmentsPage": {
+    "eyebrow": "Treatments",
+    "heading": "Treatments Designed Around You",
+    "description": "Explore our range of medical aesthetic treatments designed to enhance, refresh and restore your natural features.",
+    "categories": {
+      "facial-aesthetics": {
+        "title": "Facial Aesthetics",
+        "description": "Precise, considered injectables that enhance your natural facial structure."
+      },
+      "skin-treatments": {
+        "title": "Skin Treatments",
+        "description": "Treatments focused on skin quality, hydration and radiance."
+      },
+      "wellness-injections": {
+        "title": "Wellness & Injections",
+        "description": "Targeted wellness support to complement your aesthetic routine."
+      },
+      "consultation-aftercare": {
+        "title": "Consultation & Aftercare",
+        "description": "The conversations and support that guide every treatment we deliver."
+      }
+    }
+  },
+  "pricingPage": {
+    "eyebrow": "Pricing",
+    "heading": "Simple, Transparent Pricing",
+    "description": "A clear guide to our treatment pricing. Every plan is confirmed in full during your consultation, before any treatment begins.",
+    "disclaimer": "Treatment suitability and final pricing are confirmed during your consultation.",
+    "cta": "Book A Consultation"
+  },
+  "resultsPage": {
+    "eyebrow": "Results",
+    "headingLine1": "Real Results.",
+    "headingAccent": "Natural Confidence.",
+    "description": "A closer look at the natural, considered results we aim for with every treatment plan.",
+    "disclaimer": "Individual results vary. Results shown are specific to the individual and are not guaranteed.",
+    "filterAll": "All"
+  },
+  "aboutPage": {
+    "eyebrow": "About Us",
+    "heading": "Beauty, Refined With Purpose.",
+    "intro": "Nova Aesthetic was founded to offer a different kind of aesthetics experience — one grounded in medical expertise, unhurried consultation and a genuine respect for what makes each client's face uniquely theirs.",
+    "philosophy": {
+      "eyebrow": "Our Philosophy",
+      "heading": "Enhancement, Never Alteration",
+      "description": "We believe the best aesthetic results are the ones nobody can quite put their finger on — you simply look well-rested, healthy and entirely like yourself. Every recommendation we make is measured against that standard."
+    },
+    "approach": {
+      "eyebrow": "Our Approach",
+      "heading": "Considered, Never Rushed",
+      "description": "From your first consultation onward, we take the time to understand your goals before recommending anything. We would rather have an honest conversation about what won't suit you than deliver a treatment that doesn't serve you well."
+    },
+    "team": {
+      "eyebrow": "Meet The Team",
+      "heading": "The Practitioners Behind Nova Aesthetic"
+    },
+    "qualifications": {
+      "eyebrow": "Qualifications",
+      "heading": "Trained, Insured & Continually Learning",
+      "description": "Our practitioners hold recognised medical aesthetics qualifications and undertake regular training to stay current with best practice, safety standards and emerging techniques."
+    },
+    "naturalResults": {
+      "eyebrow": "Why It Matters",
+      "heading": "Why Natural Results Matter",
+      "description": "Overdone results date quickly and rarely age well. We plan every treatment with restraint, so your results continue to look considered — not just today, but years from now."
+    },
+    "clinicEnvironment": {
+      "eyebrow": "The Clinic",
+      "heading": "A Calm, Considered Space",
+      "description": "Our treatment rooms are designed to feel as reassuring as they are refined — a quiet, unhurried environment for what can be a deeply personal decision."
+    },
+    "safety": {
+      "eyebrow": "Safety & Standards",
+      "heading": "Safety, Without Compromise",
+      "description": "Every treatment follows strict clinical protocols, from consultation and consent through to aftercare. If a treatment isn't right for you, we'll always say so."
+    },
+    "cta": "Book Your Consultation"
+  },
+  "faqsPage": {
+    "eyebrow": "FAQs",
+    "heading": "Your Questions, Answered",
+    "description": "Everything you need to know before your first visit. Can't find what you're looking for? Get in touch and we'll be happy to help."
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "heading": "Your Journey Starts Here.",
+    "description": "Tell us a little about what you're interested in, and we'll be in touch to arrange your consultation.",
+    "formTitle": "Request A Consultation",
+    "detailsTitle": "Visit Or Get In Touch",
+    "addressTitle": "Address",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email",
+    "hoursTitle": "Opening Hours",
+    "mapTitle": "Find Our Clinic",
+    "whatsappTitle": "Prefer To Message?",
+    "whatsappDescription": "Reach us directly on WhatsApp for a quick response.",
+    "success": {
+      "heading": "Thank You",
+      "description": "Your request has been received. A member of our team will be in touch within one business day to arrange your consultation."
+    }
+  },
+  "consultationPage": {
+    "eyebrow": "Book Consultation",
+    "heading": "Let's Talk About You.",
+    "description": "Every treatment plan begins with an honest, unhurried conversation. Here's what to expect from your first visit.",
+    "steps": [
+      {
+        "title": "Consultation",
+        "description": "We start with an open conversation about your goals, concerns and features."
+      },
+      {
+        "title": "Personalised Assessment",
+        "description": "We assess your skin and facial structure to understand what will genuinely suit you."
+      },
+      {
+        "title": "Treatment Plan",
+        "description": "You'll receive a clear, written plan with no pressure or obligation to proceed."
+      },
+      {
+        "title": "Aftercare & Support",
+        "description": "We remain on hand with guidance and support throughout your journey with us."
+      }
+    ],
+    "formTitle": "Request Your Consultation"
+  },
+  "aftercarePage": {
+    "eyebrow": "Aftercare",
+    "heading": "Your Results Continue After Treatment.",
+    "description": "General aftercare guidance for our most popular treatments. Always prioritise the individual advice given by your practitioner, which may differ based on your specific treatment.",
+    "disclaimer": "This guidance is general in nature. Always follow your practitioner's individual instructions, and contact us directly if you have any concerns after treatment."
+  },
+  "legal": {
+    "privacyPolicy": {
+      "heading": "Privacy Policy",
+      "description": "How we collect, use and protect your personal information."
+    },
+    "termsConditions": {
+      "heading": "Terms & Conditions",
+      "description": "The terms that govern your use of our website and services."
+    },
+    "cookiePolicy": {
+      "heading": "Cookie Policy",
+      "description": "How we use cookies to improve your experience on our website."
+    }
+  },
+  "notFound": {
+    "heading": "Page Not Found",
+    "description": "The page you're looking for may have moved or no longer exists.",
+    "cta": "Return Home"
+  },
+  "form": {
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email",
+    "phone": "Phone",
+    "treatmentInterest": "Treatment Interested In",
+    "preferredDate": "Preferred Date",
+    "message": "Message",
+    "messageOptional": "Message (optional)",
+    "selectTreatment": "Select a treatment",
+    "requiredField": "This field is required",
+    "invalidEmail": "Please enter a valid email address",
+    "submitting": "Sending…"
+  }
+}

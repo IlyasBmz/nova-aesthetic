@@ -1,0 +1,334 @@
+{
+  "meta": {
+    "siteName": "Nova Aesthetic",
+    "titleSuffix": "Nova Aesthetic"
+  },
+  "announcementBar": "NOUVELLES CLIENTES BIENVENUES · RÉSULTATS NATURELS · SUIVI MÉDICAL",
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "treatments": "Traitements",
+    "pricing": "Tarifs",
+    "results": "Résultats",
+    "faqs": "FAQ",
+    "contact": "Contact",
+    "bookConsultation": "Réserver une Consultation",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "common": {
+    "learnMore": "En Savoir Plus",
+    "exploreTreatment": "Découvrir le Traitement",
+    "viewAllTreatments": "Voir Tous Les Traitements",
+    "bookNow": "Réserver",
+    "bookConsultation": "Réserver une Consultation",
+    "requestConsultation": "Demander une Consultation",
+    "requestMyConsultation": "Demander Ma Consultation",
+    "getDirections": "Itinéraire",
+    "followOnInstagram": "Suivre Sur Instagram",
+    "meetTheTeam": "Rencontrer l'Équipe",
+    "relatedTreatments": "Traitements Associés",
+    "priceFrom": "Dès",
+    "duration": "Durée du Soin",
+    "downtime": "Éviction Sociale",
+    "resultsTimeline": "Résultats",
+    "benefits": "Bénéfices",
+    "whoItsFor": "Pour Qui ?",
+    "whatToExpect": "À Quoi S'Attendre",
+    "process": "Déroulement du Soin",
+    "aftercare": "Conseils Post-Traitement",
+    "overview": "Présentation",
+    "frequentlyAskedQuestions": "Questions Fréquentes",
+    "exploreTreatments": "Découvrir Les Traitements",
+    "messageOnWhatsapp": "Nous Écrire Sur WhatsApp",
+    "contactUsWhatsapp": "Contactez-nous sur WhatsApp",
+    "sendMessage": "Envoyer le Message",
+    "readOurFaqs": "Consulter Notre FAQ"
+  },
+  "footer": {
+    "description": "Une esthétique médicale pensée pour sublimer votre beauté naturelle.",
+    "quickLinks": "Liens Rapides",
+    "treatments": "Traitements",
+    "contact": "Contact",
+    "follow": "Suivez-nous",
+    "language": "Langue",
+    "openingHours": "Horaires d'Ouverture",
+    "openingHoursValue": "Lun–Ven 9h00–18h00, Sam 10h00–16h00",
+    "copyright": "© {year} Nova Aesthetic. Tous droits réservés.",
+    "privacyPolicy": "Politique de Confidentialité",
+    "termsConditions": "Conditions Générales",
+    "cookiePolicy": "Politique de Cookies"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Sublimer. Affiner. Révéler.",
+      "headingLine1": "L'Esthétique Naturelle.",
+      "headingAccent": "En Toute Confiance.",
+      "description": "Des traitements esthétiques médicaux personnalisés selon vos traits, conçus pour sublimer votre beauté naturelle.",
+      "primaryCta": "Réserver une Consultation",
+      "secondaryCta": "Découvrir Les Traitements"
+    },
+    "trustPoints": {
+      "medicalLed": {
+        "title": "Suivi Médical",
+        "description": "Chaque plan de traitement est conçu et réalisé par des praticiennes qualifiées."
+      },
+      "premiumProducts": {
+        "title": "Produits Haut de Gamme",
+        "description": "Nous n'utilisons que des produits de qualité médicale, fiables et sûrs."
+      },
+      "naturalResults": {
+        "title": "Résultats Naturels",
+        "description": "Notre philosophie : sublimer, jamais surtraiter."
+      }
+    },
+    "signatureTreatments": {
+      "eyebrow": "Nos Soins",
+      "heading": "Nos Traitements Signature",
+      "subtitle": "Des transformations subtiles. Des résultats résolument naturels."
+    },
+    "about": {
+      "eyebrow": "À Propos de Nova Aesthetic",
+      "headingLine1": "Expérimentées.",
+      "headingLine2": "De Confiance.",
+      "headingAccent": "À Votre Écoute.",
+      "description": "Nova Aesthetic est né d'une conviction : l'esthétique médicale doit rester personnelle, jamais transactionnelle. Chaque visite débute par un échange sincère sur vos traits, votre peau et ce que vous souhaitez voir évoluer — et tout aussi important, ce que vous souhaitez préserver tel quel.",
+      "checklist": [
+        "Praticiennes Qualifiées et Assurées",
+        "Produits de Qualité Médicale",
+        "Plans de Traitement Personnalisés",
+        "Résultats Naturels",
+        "Une Attention Centrée Sur Vous"
+      ]
+    },
+    "consultationCard": {
+      "title": "Réservez Votre Consultation",
+      "description": "Faites le premier pas vers une confiance retrouvée dans votre peau.",
+      "cta": "Réserver"
+    },
+    "featureCards": {
+      "eyebrow": "Comment Ça Marche",
+      "heading": "Votre Parcours Avec Nous",
+      "consultation": {
+        "title": "Votre Consultation",
+        "description": "Chaque parcours débute par une consultation personnalisée."
+      },
+      "products": {
+        "title": "Produits Haut de Gamme",
+        "description": "Nous utilisons des produits de qualité médicale pour des résultats sûrs et sublimes."
+      },
+      "aftercare": {
+        "title": "Le Suivi Compte",
+        "description": "Suivez nos conseils post-traitement pour un résultat optimal."
+      },
+      "visit": {
+        "title": "Visitez La Clinique",
+        "description": "42 Wimpole Street, Marylebone, Londres W1G 8AN"
+      }
+    },
+    "whyChoose": {
+      "eyebrow": "Notre Différence",
+      "heading": "Pourquoi Nova Aesthetic ?",
+      "reasons": [
+        {
+          "title": "Expertise Médicale",
+          "description": "Des traitements fondés sur des preuves, réalisés avec soin et précision."
+        },
+        {
+          "title": "Résultats Naturels",
+          "description": "Notre philosophie : sublimer, jamais surtraiter."
+        },
+        {
+          "title": "Un Suivi Personnalisé",
+          "description": "Chaque plan de traitement est pensé autour de vous."
+        },
+        {
+          "title": "Produits Haut de Gamme",
+          "description": "Nous n'utilisons que des produits esthétiques de qualité médicale reconnue."
+        },
+        {
+          "title": "Accompagnement Post-Traitement",
+          "description": "Nous vous accompagnons tout au long de votre parcours."
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Témoignages",
+      "heading": "Les Mots de Nos Clientes"
+    },
+    "instagram": {
+      "eyebrow": "Suivez-Nous",
+      "heading": "Suivez Notre Parcours",
+      "handle": "@novaaesthetic"
+    },
+    "finalCta": {
+      "heading": "Prête à Vous Sentir Vous-Même, en Version Sublimée ?",
+      "subtitle": "Réservez votre consultation personnalisée et découvrez un plan de traitement pensé pour vous.",
+      "cta": "Réservez Votre Consultation"
+    }
+  },
+  "treatmentsPage": {
+    "eyebrow": "Traitements",
+    "heading": "Des Traitements Pensés Pour Vous",
+    "description": "Découvrez notre gamme de traitements esthétiques médicaux conçus pour sublimer, raviver et restaurer vos traits naturels.",
+    "categories": {
+      "facial-aesthetics": {
+        "title": "Esthétique du Visage",
+        "description": "Des injectables précis et réfléchis qui subliment votre structure faciale naturelle."
+      },
+      "skin-treatments": {
+        "title": "Soins de la Peau",
+        "description": "Des traitements centrés sur la qualité de peau, l'hydratation et l'éclat."
+      },
+      "wellness-injections": {
+        "title": "Bien-être et Injections",
+        "description": "Un soutien bien-être ciblé, en complément de votre routine esthétique."
+      },
+      "consultation-aftercare": {
+        "title": "Consultation et Suivi",
+        "description": "Les échanges et l'accompagnement qui guident chacun de nos traitements."
+      }
+    }
+  },
+  "pricingPage": {
+    "eyebrow": "Tarifs",
+    "heading": "Des Tarifs Simples et Transparents",
+    "description": "Un aperçu clair de nos tarifs. Chaque plan est confirmé en détail lors de votre consultation, avant tout traitement.",
+    "disclaimer": "L'adéquation du traitement et le tarif définitif sont confirmés lors de votre consultation.",
+    "cta": "Réserver une Consultation"
+  },
+  "resultsPage": {
+    "eyebrow": "Résultats",
+    "headingLine1": "Des Résultats Réels.",
+    "headingAccent": "Une Confiance Naturelle.",
+    "description": "Un aperçu des résultats naturels et réfléchis que nous visons pour chaque plan de traitement.",
+    "disclaimer": "Les résultats varient selon chaque personne. Les résultats présentés sont propres à l'individu et ne sont pas garantis.",
+    "filterAll": "Tout"
+  },
+  "aboutPage": {
+    "eyebrow": "À Propos",
+    "heading": "La Beauté, Réinventée Avec Sens.",
+    "intro": "Nova Aesthetic est né du désir d'offrir une autre vision de l'esthétique médicale — fondée sur l'expertise médicale, une consultation sans précipitation et un profond respect de ce qui rend chaque visage unique.",
+    "philosophy": {
+      "eyebrow": "Notre Philosophie",
+      "heading": "Sublimer, Jamais Transformer",
+      "description": "Nous croyons que les meilleurs résultats esthétiques sont ceux que l'on ne sait pas vraiment expliquer — vous paraissez simplement reposée, en bonne santé et pleinement vous-même. Chaque recommandation que nous formulons est mesurée à cette exigence."
+    },
+    "approach": {
+      "eyebrow": "Notre Approche",
+      "heading": "Réfléchie, Jamais Précipitée",
+      "description": "Dès votre première consultation, nous prenons le temps de comprendre vos objectifs avant toute recommandation. Nous préférons un échange honnête sur ce qui ne vous conviendrait pas plutôt qu'un traitement qui ne vous servirait pas."
+    },
+    "team": {
+      "eyebrow": "Rencontrez l'Équipe",
+      "heading": "Les Praticiennes de Nova Aesthetic"
+    },
+    "qualifications": {
+      "eyebrow": "Qualifications",
+      "heading": "Formées, Assurées et En Formation Continue",
+      "description": "Nos praticiennes détiennent des qualifications reconnues en esthétique médicale et suivent des formations régulières pour rester à la pointe des bonnes pratiques, des normes de sécurité et des techniques émergentes."
+    },
+    "naturalResults": {
+      "eyebrow": "Pourquoi Cela Compte",
+      "heading": "Pourquoi le Naturel Est Essentiel",
+      "description": "Les résultats trop marqués vieillissent mal et rapidement. Nous concevons chaque traitement avec mesure, pour que vos résultats restent harmonieux — aujourd'hui comme dans plusieurs années."
+    },
+    "clinicEnvironment": {
+      "eyebrow": "La Clinique",
+      "heading": "Un Espace Apaisant et Réfléchi",
+      "description": "Nos salles de soins sont pensées pour être aussi rassurantes que raffinées — un cadre calme et sans précipitation pour une décision profondément personnelle."
+    },
+    "safety": {
+      "eyebrow": "Sécurité et Normes",
+      "heading": "La Sécurité, Sans Compromis",
+      "description": "Chaque traitement suit des protocoles cliniques stricts, de la consultation au consentement jusqu'au suivi post-traitement. Si un traitement ne vous convient pas, nous vous le dirons toujours."
+    },
+    "cta": "Réservez Votre Consultation"
+  },
+  "faqsPage": {
+    "eyebrow": "FAQ",
+    "heading": "Vos Questions, Nos Réponses",
+    "description": "Tout ce qu'il faut savoir avant votre première visite. Vous ne trouvez pas votre réponse ? Contactez-nous, nous serons ravies de vous aider."
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "heading": "Votre Parcours Commence Ici.",
+    "description": "Parlez-nous de ce qui vous intéresse, et nous vous recontacterons pour organiser votre consultation.",
+    "formTitle": "Demander Une Consultation",
+    "detailsTitle": "Nous Rendre Visite ou Nous Contacter",
+    "addressTitle": "Adresse",
+    "phoneTitle": "Téléphone",
+    "emailTitle": "Email",
+    "hoursTitle": "Horaires d'Ouverture",
+    "mapTitle": "Trouver Notre Clinique",
+    "whatsappTitle": "Vous Préférez Nous Écrire ?",
+    "whatsappDescription": "Contactez-nous directement sur WhatsApp pour une réponse rapide.",
+    "success": {
+      "heading": "Merci",
+      "description": "Votre demande a bien été reçue. Un membre de notre équipe vous recontactera sous un jour ouvré pour organiser votre consultation."
+    }
+  },
+  "consultationPage": {
+    "eyebrow": "Réserver une Consultation",
+    "heading": "Parlons de Vous.",
+    "description": "Chaque plan de traitement débute par un échange honnête et sans précipitation. Voici à quoi vous attendre lors de votre première visite.",
+    "steps": [
+      {
+        "title": "Consultation",
+        "description": "Nous débutons par un échange ouvert sur vos objectifs, préoccupations et traits."
+      },
+      {
+        "title": "Évaluation Personnalisée",
+        "description": "Nous évaluons votre peau et votre structure faciale pour comprendre ce qui vous conviendra réellement."
+      },
+      {
+        "title": "Plan de Traitement",
+        "description": "Vous recevez un plan clair et écrit, sans pression ni obligation de poursuivre."
+      },
+      {
+        "title": "Suivi et Accompagnement",
+        "description": "Nous restons disponibles pour vous conseiller et vous accompagner tout au long de votre parcours."
+      }
+    ],
+    "formTitle": "Demandez Votre Consultation"
+  },
+  "aftercarePage": {
+    "eyebrow": "Suivi Post-Traitement",
+    "heading": "Vos Résultats Évoluent Après le Traitement.",
+    "description": "Des conseils généraux de suivi pour nos traitements les plus populaires. Privilégiez toujours les conseils individuels donnés par votre praticienne, qui peuvent différer selon votre traitement spécifique.",
+    "disclaimer": "Ces conseils sont de nature générale. Suivez toujours les instructions individuelles de votre praticienne, et contactez-nous directement en cas de doute après un traitement."
+  },
+  "legal": {
+    "privacyPolicy": {
+      "heading": "Politique de Confidentialité",
+      "description": "Comment nous collectons, utilisons et protégeons vos données personnelles."
+    },
+    "termsConditions": {
+      "heading": "Conditions Générales",
+      "description": "Les conditions qui régissent l'utilisation de notre site et de nos services."
+    },
+    "cookiePolicy": {
+      "heading": "Politique de Cookies",
+      "description": "Comment nous utilisons les cookies pour améliorer votre expérience sur notre site."
+    }
+  },
+  "notFound": {
+    "heading": "Page Introuvable",
+    "description": "La page que vous recherchez a peut-être été déplacée ou n'existe plus.",
+    "cta": "Retour à l'Accueil"
+  },
+  "form": {
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "treatmentInterest": "Traitement Souhaité",
+    "preferredDate": "Date Souhaitée",
+    "message": "Message",
+    "messageOptional": "Message (facultatif)",
+    "selectTreatment": "Sélectionnez un traitement",
+    "requiredField": "Ce champ est requis",
+    "invalidEmail": "Veuillez saisir une adresse email valide",
+    "submitting": "Envoi en cours…"
+  }
+}
